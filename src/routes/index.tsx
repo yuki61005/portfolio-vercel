@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, Download, Github, Linkedin, Twitter } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Download, Github, Linkedin } from "lucide-react";
 import { site, skills, projects } from "@/lib/site-config";
 
 export const Route = createFileRoute("/")({
@@ -40,15 +40,15 @@ function Home() {
         <div className="container-wide relative z-10 grid min-h-[92vh] grid-cols-12 items-center gap-8 py-24">
           <div className="col-span-12 md:col-span-10">
             <div className="font-mono text-xs uppercase tracking-[0.3em] text-vermilion anim-fade">
-              · {site.location} · available for select work
+              · {site.location} · Open to full-time roles from April 2027
             </div>
             <h1 className="mt-6 font-display font-bold tracking-tight anim-fade-up"
                 style={{ fontSize: "clamp(3.8rem, 12vw, 11rem)", lineHeight: 0.88, letterSpacing: "-0.04em" }}>
-              My<br />awesome<br />portfolio
+              Htoo<br />Khant<br />Kyaw
             </h1>
             <p className="mt-8 font-display font-medium anim-fade-up"
                style={{ fontSize: "clamp(1.4rem, 4vw, 2.6rem)", maxWidth: "20ch" }}>
-              Developer · Writer · Image making
+              Web Developer · IT Engineering Student
             </p>
             <p className="mt-6 max-w-[44ch] text-lg text-foreground/75 anim-fade-up">
               {site.longBio}
@@ -61,15 +61,16 @@ function Home() {
               >
                 View work <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
+              {site.resumeUrl && (
               <a
                 href={site.resumeUrl}
                 className="inline-flex items-center gap-2 rounded-full border border-foreground/20 bg-background/60 px-6 py-3 text-sm font-medium backdrop-blur-sm transition-colors hover:border-foreground hover:text-vermilion"
               >
                 <Download className="h-4 w-4" /> Résumé
               </a>
+              )}
               <div className="ml-2 flex items-center gap-1">
                 <a href={site.social.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="grid h-10 w-10 place-items-center rounded-full text-foreground/60 hover:text-foreground"><Github className="h-4 w-4" /></a>
-                <a href={site.social.twitter} target="_blank" rel="noreferrer" aria-label="Twitter" className="grid h-10 w-10 place-items-center rounded-full text-foreground/60 hover:text-foreground"><Twitter className="h-4 w-4" /></a>
                 <a href={site.social.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="grid h-10 w-10 place-items-center rounded-full text-foreground/60 hover:text-foreground"><Linkedin className="h-4 w-4" /></a>
               </div>
             </div>
@@ -130,7 +131,7 @@ function Home() {
       <section className="border-t border-border bg-foreground text-background">
         <div className="container-wide grid items-center gap-8 py-20 md:grid-cols-2">
           <h2 className="font-display text-4xl font-bold leading-tight md:text-5xl">
-            Have a project in mind?<br />
+            Looking for a junior engineer?<br />
             <span className="text-vermilion">Let's talk.</span>
           </h2>
           <div className="md:justify-self-end">

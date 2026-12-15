@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { Mail, MapPin, Send, Github, Twitter, Linkedin } from "lucide-react";
+import { Mail, MapPin, Send, Github, Linkedin } from "lucide-react";
 import { toast } from "sonner";
 import { site } from "@/lib/site-config";
 
@@ -64,7 +64,6 @@ function ContactPage() {
 
           <div className="mt-10 flex gap-2">
             <a href={site.social.github} target="_blank" rel="noreferrer" className="grid h-10 w-10 place-items-center rounded-md border border-border hover:border-vermilion hover:text-vermilion"><Github className="h-4 w-4" /></a>
-            <a href={site.social.twitter} target="_blank" rel="noreferrer" className="grid h-10 w-10 place-items-center rounded-md border border-border hover:border-vermilion hover:text-vermilion"><Twitter className="h-4 w-4" /></a>
             <a href={site.social.linkedin} target="_blank" rel="noreferrer" className="grid h-10 w-10 place-items-center rounded-md border border-border hover:border-vermilion hover:text-vermilion"><Linkedin className="h-4 w-4" /></a>
           </div>
         </header>

@@ -11,13 +11,13 @@ export const site = {
   email: "hkkportfolio97@gmail.com",
   phone: "080-3055-4654",
   location: "Tokyo, Japan",
-  resumeUrl: "/resume.pdf",
-  url: "https://example.com",
+  // Put resume.pdf in /public and set this to "/resume.pdf" to show the résumé button.
+  resumeUrl: "",
+  url: "https://portfolio-vercel-nine-mu.vercel.app",
   languages: "JLPT N2 · ビジネスレベル 上中級 / English / Burmese",
   social: {
     github: "https://github.com/yuki61005",
     linkedin: "https://linkedin.com/in/hkkportfolio/",
-    twitter: "https://twitter.com",
   },
 };
 

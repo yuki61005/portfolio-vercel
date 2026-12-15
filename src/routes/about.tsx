@@ -51,12 +51,14 @@ function AboutPage() {
             </ul>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
+              {site.resumeUrl && (
               <a
                 href={site.resumeUrl}
                 className="group inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-opacity hover:opacity-90"
               >
                 <Download className="h-4 w-4" /> Download CV
               </a>
+              )}
               <a href={site.social.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-foreground/20 px-5 py-2.5 text-sm font-medium hover:border-foreground hover:text-vermilion">
                 <Github className="h-4 w-4" /> GitHub
               </a>

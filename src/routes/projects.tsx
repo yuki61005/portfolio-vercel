@@ -1,14 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, useMemo } from "react";
 import { ArrowUpRight, Github } from "lucide-react";
-import { projects } from "@/lib/site-config";
+import { site, projects } from "@/lib/site-config";
 
 export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
-      { title: "Projects — Aoi Tanaka" },
+      { title: `Projects — ${site.name}` },
       { name: "description", content: "Selected engineering work, tools, and experiments." },
-      { property: "og:title", content: "Projects — Aoi Tanaka" },
+      { property: "og:title", content: `Projects — ${site.name}` },
       { property: "og:description", content: "Selected engineering work, tools, and experiments." },
       { property: "og:url", content: "/projects" },
     ],

@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { LogoMark } from "./Logo";
 import { site } from "@/lib/site-config";
 
@@ -31,9 +31,6 @@ export function Footer() {
             <div className="mt-4 flex gap-2">
               <a href={site.social.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="grid h-9 w-9 place-items-center rounded-md border border-border hover:border-vermilion hover:text-vermilion transition-colors">
                 <Github className="h-4 w-4" />
-              </a>
-              <a href={site.social.twitter} target="_blank" rel="noreferrer" aria-label="Twitter" className="grid h-9 w-9 place-items-center rounded-md border border-border hover:border-vermilion hover:text-vermilion transition-colors">
-                <Twitter className="h-4 w-4" />
               </a>
               <a href={site.social.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="grid h-9 w-9 place-items-center rounded-md border border-border hover:border-vermilion hover:text-vermilion transition-colors">
                 <Linkedin className="h-4 w-4" />
