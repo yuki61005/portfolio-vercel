@@ -42,7 +42,7 @@ function ContactPage() {
             Say hello.
           </h1>
           <p className="mt-6 max-w-md text-muted-foreground">
-            Working on something interesting? Have a question about an essay? I read every message and reply within a couple of days.
+            Hiring for a junior engineer role, or want to talk about one of my projects? I read every message and reply within a couple of days.
           </p>
 
           <dl className="mt-12 space-y-5">
@@ -95,7 +95,7 @@ function ContactPage() {
               onChange={(e) => setForm({ ...form, message: e.target.value })}
               rows={6}
               className="mt-2 w-full resize-none border-0 border-b border-border bg-transparent py-3 text-base outline-none transition-colors focus:border-vermilion"
-              placeholder="Tell me about your project…"
+              placeholder="Your message…"
             />
           </div>
           <button

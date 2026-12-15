@@ -7,7 +7,7 @@ export const site = {
   shortBio:
     "Junior web developer building engaging, functional user experiences with React, Next.js, and modern tooling.",
   longBio:
-    "I'm a junior web developer based in Tokyo, currently studying IT Engineering at 読売理工医療福祉専門学校. With a foundation in HTML5, CSS3, JavaScript, and React.js — and a growing toolkit across Node.js, TypeScript, and Tailwind — I'm focused on shipping clean, accessible, and performant web products. Coming from a chemistry background and a year of immersing myself in Japanese language and culture, I bring curiosity, discipline, and a problem-solving mindset to every codebase I touch.",
+    "I'm a junior web developer based in Tokyo, currently studying IT Engineering at 読売理工医療福祉専門学校. With a foundation in HTML5, CSS3, JavaScript, and React.js — and a growing toolkit across Node.js, TypeScript, and Tailwind — I'm focused on shipping clean, accessible, and performant web products. Coming from a chemistry background and two years of immersing myself in Japanese language and culture, I bring curiosity, discipline, and a problem-solving mindset to every codebase I touch.",
   email: "hkkportfolio97@gmail.com",
   phone: "080-3055-4654",
   location: "Tokyo, Japan",
